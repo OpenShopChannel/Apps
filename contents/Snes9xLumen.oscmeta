@@ -23,6 +23,12 @@
             "GameCube Controller",
             "SDHC"
         ],
+        "flags": [
+            "ai_assisted"
+        ],
+        "notices": {
+            "ai_statement": "Developed with AI coding assistance under the author's direction. The author directs the changes and tests every release on a real Wii; menus and downloads are also checked in Dolphin. Source code is public under the GNU GPL."
+        },
         "version": "auto"
     },
     "source": {

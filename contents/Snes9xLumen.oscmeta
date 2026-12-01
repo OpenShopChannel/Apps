@@ -1,0 +1,40 @@
+{
+    "information": {
+        "name": "Snes9x Lumen",
+        "author": "Sebastián Mauricio Cabrera",
+        "author_preferred_contacts": "GitHub issues: https://github.com/SebastianMauricioC/Snes9xLumen/issues",
+        "contributors": [
+            "NiuuS (Snes9x RX)",
+            "Tantric (Snes9x GX)",
+            "Snes9x Team"
+        ],
+        "category": "emulators",
+        "supported_platforms": [
+            "wii",
+            "vwii"
+        ],
+        "peripherals": [
+            "Wii Remote",
+            "Wii Remote",
+            "Wii Remote",
+            "Wii Remote",
+            "Nunchuk",
+            "Classic Controller",
+            "GameCube Controller",
+            "SDHC"
+        ],
+        "flags": [
+            "ai_assisted"
+        ],
+        "notices": {
+            "ai_statement": "Developed with AI coding assistance under the author's direction. The author directs the changes and tests every release on a real Wii; menus and downloads are also checked in Dolphin. Source code is public under the GNU GPL."
+        },
+        "version": "auto"
+    },
+    "source": {
+        "type": "github_release",
+        "format": "zip",
+        "repository": "SebastianMauricioC/Snes9xLumen",
+        "file": "Snes9xLumen-*.zip"
+    }
+}

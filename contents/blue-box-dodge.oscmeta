@@ -17,7 +17,7 @@
     "type": "github_release",
     "format": "zip",
     "repository": "Doosan-The-Destroyer/Blue-Box-Dodge-HomeBrew",
-    "file": "Blue Box Dodge.zip"
+    "file": "BlueBoxDodge.zip"
   },
   "treatments": [
     {

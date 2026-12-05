@@ -1,0 +1,31 @@
+{
+  "information": {
+    "name": "Holdys Mod",
+    "author": "Holdy",
+    "category": "games",
+    "supported_platforms": [
+      "wii",
+      "vwii",
+      "wii_mini"
+    ],
+    "peripherals": [
+      "Wii Remote"
+    ],
+    "version": "1.1"
+  },
+  "source": {
+    "type": "github_release",
+    "format": "zip",
+    "repository": "holdyscratchcoder/korbo-donut",
+    "file": "app-*.zip"
+  },
+  "treatments": [
+    {
+      "treatment": "meta.set",
+      "arguments": [
+        "coder",
+        "Author Name"
+      ]
+    }
+  ]
+}

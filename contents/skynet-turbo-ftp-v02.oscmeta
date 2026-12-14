@@ -1,0 +1,17 @@
+{
+    "information": {
+        "name": "Wii Turbo FTP",
+        "author": "Jeremy B. (soapdishbandit)",
+        "author_preferred_contacts": "https://github.com/soapdishbandit/wii-turbo-ftp/issues",
+        "contributors": ["Mitchell Vizensky (libwiieth)"],
+        "category": "utilities",
+        "supported_platforms": ["wii"],
+        "peripherals": ["Wii Remote"],
+        "version": "1.0.0-public-rc1"
+    },
+    "source": {
+        "type": "url",
+        "format": "zip",
+        "location": "https://github.com/soapdishbandit/wii-turbo-ftp/releases/download/v1.0.0-public-rc1/Wii-Turbo-FTP-1.0.0-public-rc1-HBC.zip"
+    }
+}

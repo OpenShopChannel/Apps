@@ -1,0 +1,24 @@
+{
+    "information": {
+        "name": "WiiTTP",
+        "author": "varadig",
+        "author_preferred_contacts": "GitHub issues: https://github.com/varadig/WiiTTP/issues",
+        "category": "utilities",
+        "supported_platforms": [
+            "wii"
+        ],
+        "peripherals": [
+            "Wii Remote",
+            "GameCube Controller",
+            "Classic Controller",
+            "SDHC"
+        ],
+        "version": "auto"
+    },
+    "source": {
+        "type": "github_release",
+        "format": "zip",
+        "repository": "varadig/WiiTTP",
+        "file": "WiiTTP-*.zip"
+    }
+}

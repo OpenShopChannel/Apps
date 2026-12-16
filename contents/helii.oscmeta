@@ -16,7 +16,8 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "http://stepheneisenhauer.com/wii/helii-0.2.zip"
+        "location": "http://stepheneisenhauer.com/wii/helii-0.2.zip",
+        "update": false
     },
     "treatments": [
         {

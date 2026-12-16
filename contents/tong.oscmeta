@@ -17,6 +17,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/tong.zip"
+        "location": "https://hbbarchive.oscwii.org/tong.zip",
+        "update": false
     }
 }

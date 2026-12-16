@@ -17,6 +17,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/COVID_19_Apocalypse.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/COVID_19_Apocalypse.zip",
+        "update": false
     }
 }

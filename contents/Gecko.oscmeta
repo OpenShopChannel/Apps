@@ -17,6 +17,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/Gecko.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/Gecko.zip",
+        "update": false
     }
 }

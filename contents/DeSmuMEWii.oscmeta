@@ -20,7 +20,8 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/DeSmuMEWii.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/DeSmuMEWii.zip",
+        "update": false
     },
     "treatments": [
         {

@@ -17,6 +17,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/mudclient177-wii.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/mudclient177-wii.zip",
+        "update": false
     }
 }

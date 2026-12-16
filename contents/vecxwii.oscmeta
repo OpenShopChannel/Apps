@@ -2,7 +2,9 @@
     "information": {
         "name": "VectrexWii",
         "author": "Aruskano",
-        "authors": ["cmyksoda"],
+        "authors": [
+            "cmyksoda"
+        ],
         "category": "emulators",
         "supported_platforms": [
             "wii",

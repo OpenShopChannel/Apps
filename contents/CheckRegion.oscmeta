@@ -12,6 +12,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/CheckRegion.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/CheckRegion.zip",
+        "update": false
     }
 }

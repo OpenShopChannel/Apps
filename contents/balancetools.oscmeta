@@ -16,7 +16,8 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/baltools-1.0.zip"
+        "location": "https://hbbarchive.oscwii.org/baltools-1.0.zip",
+        "update": false
     },
     "treatments": [
         {

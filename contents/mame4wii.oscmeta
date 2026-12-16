@@ -18,7 +18,8 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/mame4wii.zip"
+        "location": "https://hbbarchive.oscwii.org/mame4wii.zip",
+        "update": false
     },
     "treatments": [
         {

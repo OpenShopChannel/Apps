@@ -20,7 +20,8 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/yabause-r2926wii-beta26.zip"
+        "location": "https://hbbarchive.oscwii.org/yabause-r2926wii-beta26.zip",
+        "update": false
     },
     "treatments": [
         {

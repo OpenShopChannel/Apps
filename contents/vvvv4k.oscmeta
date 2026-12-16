@@ -20,6 +20,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/vvvv4k.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/vvvv4k.zip",
+        "update": false
     }
 }

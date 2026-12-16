@@ -20,6 +20,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/wiitrouble.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/wiitrouble.zip",
+        "update": false
     }
 }

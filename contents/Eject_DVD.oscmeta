@@ -16,6 +16,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/Eject_DVD.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/Eject_DVD.zip",
+        "update": false
     }
 }

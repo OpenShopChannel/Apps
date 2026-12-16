@@ -16,7 +16,8 @@
     "source": {
         "type": "url",
         "format": "7z",
-        "location": "https://hbbarchive.oscwii.org/YGO-DT_Tool.7z"
+        "location": "https://hbbarchive.oscwii.org/YGO-DT_Tool.7z",
+        "update": false
     },
     "treatments": [
         {

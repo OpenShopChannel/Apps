@@ -16,6 +16,7 @@
     "source": {
         "type": "url",
         "format": "7z",
-        "location": "https://hbbarchive.oscwii.org/FTPii_0.0.22_HBC_package.7z"
+        "location": "https://hbbarchive.oscwii.org/FTPii_0.0.22_HBC_package.7z",
+        "update": false
     }
 }

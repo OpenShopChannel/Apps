@@ -17,6 +17,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/bqop.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/bqop.zip",
+        "update": false
     }
 }

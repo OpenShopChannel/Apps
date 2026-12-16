@@ -19,6 +19,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/seeprom-viewer.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/seeprom-viewer.zip",
+        "update": false
     }
 }

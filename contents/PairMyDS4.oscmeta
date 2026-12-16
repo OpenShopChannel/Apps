@@ -20,6 +20,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/PairMyDS4.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/PairMyDS4.zip",
+        "update": false
     }
 }

@@ -17,7 +17,8 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/neopop.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/neopop.zip",
+        "update": false
     },
     "treatments": [
         {

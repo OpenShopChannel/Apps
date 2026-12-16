@@ -27,9 +27,9 @@
         "version": "auto"
     },
     "source": {
-        "type": "github_release",
+        "type": "url",
         "format": "zip",
-        "repository": "RiiConnect24/Wii-Mod-Lite",
-        "file": "WiiModLite_v*.zip"
+        "location": "https://hbbarchive.oscwii.org/WiiModLite.zip",
+        "update": false
     }
 }

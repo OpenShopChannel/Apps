@@ -29,7 +29,8 @@
         "type": "url",
         "format": "zip",
         "location": "https://hbbarchive.oscwii.org/Cfg_USB_Loader_70_Mod_r78.11.zip",
-        "comment": "Obtained from ModMii\u0027s GitHub repo @ https://github.com/modmii/modmii.github.io"
+        "comment": "Obtained from ModMii\u0027s GitHub repo @ https://github.com/modmii/modmii.github.io",
+        "update": false
     },
     "treatments": [
         {

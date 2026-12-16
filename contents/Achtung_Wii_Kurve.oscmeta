@@ -24,6 +24,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/Achtung_Wii_Kurve.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/Achtung_Wii_Kurve.zip",
+        "update": false
     }
 }

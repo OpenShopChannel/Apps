@@ -11,7 +11,9 @@
             "Wii Remote"
         ],
         "version": "auto",
-        "flags": ["writes_to_nand"]
+        "flags": [
+            "writes_to_nand"
+        ]
     },
     "source": {
         "type": "github_release",

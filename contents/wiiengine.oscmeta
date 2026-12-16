@@ -22,6 +22,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/wiiengine.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/wiiengine.zip",
+        "update": false
     }
 }

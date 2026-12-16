@@ -18,7 +18,8 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/PattView-Wii.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/PattView-Wii.zip",
+        "update": false
     },
     "treatments": [
         {

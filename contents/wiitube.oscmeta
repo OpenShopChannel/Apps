@@ -1,0 +1,25 @@
+{
+    "information": {
+        "name": "Wii Tube",
+        "author": "aidaninvents",
+        "category": "media",
+        "supported_platforms": [
+            "wii",
+            "vwii",
+            "wii_mini"
+        ],
+        "peripherals": [
+            "Wii Remote",
+            "Classic Controller",
+            "GameCube Controller",
+            "SDHC"
+        ],
+        "version": "auto"
+    },
+    "source": {
+        "type": "github_release",
+        "format": "zip",
+        "repository": "aidaninvents/WiiTube",
+        "file": "WiiTube.zip"
+    }
+}

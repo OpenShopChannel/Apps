@@ -1,0 +1,31 @@
+{
+    "information": {
+        "name": "WiiTube",
+        "author": "aidaninvents",
+        "category": "media",
+        "supported_platforms": [
+            "wii",
+            "vwii",
+            "wii_mini"
+        ],
+        "peripherals": [
+            "Wii Remote",
+            "Classic Controller",
+            "GameCube Controller",
+            "SDHC"
+        ],
+        "flags": [
+            "ai_assisted"
+        ],
+        "notices": {
+            "ai_statement": "this project, being Wii Tube is managed by me, I only use ai for code generation to make it possible and modify if needed. No images nor media is ai-generated, even the logo. ( i made the text wii tube in a font then used hex #7d7d7d to color the red on the youtube logo)"
+        },
+        "version": "auto"
+    },
+    "source": {
+        "type": "github_release",
+        "format": "zip",
+        "repository": "aidaninvents/WiiTube",
+        "file": "WiiTube.zip"
+    }
+}

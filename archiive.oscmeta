@@ -1,0 +1,28 @@
+{
+  "information": {
+    "name": "Archiive",
+    "author": "giggles848",
+    "category": "media",
+    "supported_platforms": [
+      "wii"
+    ],
+    "peripherals": [
+      "Wii Remote",
+      "USB Keyboard",
+      "SDHC"
+    ],
+    "flags": [
+      "ai_assisted"
+    ],
+    "notices": {
+      "ai_statement": "Most of Archiive's code was written with the help of Claude, an AI assistant. Every change is tested on a real Wii and in Dolphin. Icons, cursors, button prompts, fonts, and music are human-made."
+    },
+    "version": "auto"
+  },
+  "source": {
+    "type": "github_release",
+    "format": "zip",
+    "repository": "giggles848/Archiive",
+    "file": "Archiive.zip"
+  }
+}

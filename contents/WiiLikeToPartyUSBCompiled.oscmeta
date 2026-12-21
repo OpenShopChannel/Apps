@@ -1,6 +1,30 @@
-"source": {
-    "type": "github_release",
-    "format": "7z",
-    "repository": "hainox10-maker/WiiLikeToParty-USB-Compiled",
-    "file": "WiiLikeToParty.7z"
+
+{
+    "information": {
+        "name": "Wii Like To Party",
+        "author": "hainox10-maker",
+        "author_preferred_contacts": "",
+        "category": "utilities",
+        "version": "1.1.0",
+        "supported_platforms": [
+            "wii",
+            "vwii"
+        ],
+        "peripherals": []
+    },
+    "source": {
+        "type": "github_release",
+        "format": "7z",
+        "repository": "hainox10-maker/WiiLikeToParty-USB-Compiled",
+        "file": "WiiLikeToParty.7z"
+    },
+    "treatments": [
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "WiiLikeToParty/",
+                "apps/WiiLikeToParty/"
+            ]
+        }
+    ]
 }

@@ -1,0 +1,6 @@
+"source": {
+    "type": "github_release",
+    "format": "7z",
+    "repository": "hainox10-maker/WiiLikeToParty-USB-Compiled",
+    "file": "WiiLikeToParty.7z"
+}

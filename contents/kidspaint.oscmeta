@@ -21,6 +21,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/kidspaint.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/kidspaint.zip",
+        "update": false
     }
 }

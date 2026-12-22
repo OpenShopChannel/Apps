@@ -15,7 +15,8 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/DumpMiiNANDv1.2.zip"
+        "location": "https://hbbarchive.oscwii.org/DumpMiiNANDv1.2.zip",
+        "update": false
     },
     "treatments": [
         {

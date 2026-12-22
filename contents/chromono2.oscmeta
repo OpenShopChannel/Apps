@@ -17,6 +17,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/chromono2.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/chromono2.zip",
+        "update": false
     }
 }

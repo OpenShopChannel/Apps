@@ -18,7 +18,8 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/cert_sys_extractor.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/cert_sys_extractor.zip",
+        "update": false
     },
     "treatments": [
         {

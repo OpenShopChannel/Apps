@@ -21,6 +21,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/RealWnD_Mini.zip"
+        "location": "https://hbbarchive.oscwii.org/RealWnD_Mini.zip",
+        "update": false
     }
 }

@@ -23,6 +23,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/Settings-Editor-GUI.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/Settings-Editor-GUI.zip",
+        "update": false
     }
 }

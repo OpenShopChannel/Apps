@@ -16,7 +16,8 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/Wii-Themer.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/Wii-Themer.zip",
+        "update": false
     },
     "treatments": [
         {

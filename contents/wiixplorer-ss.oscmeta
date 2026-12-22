@@ -28,6 +28,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/wiixplorer-ss.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/wiixplorer-ss.zip",
+        "update": false
     }
 }

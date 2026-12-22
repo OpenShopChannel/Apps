@@ -18,6 +18,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/TrojanWii.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/TrojanWii.zip",
+        "update": false
     }
 }

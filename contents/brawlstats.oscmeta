@@ -19,7 +19,8 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/brawlstats.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/brawlstats.zip",
+        "update": false
     },
     "treatments": [
         {

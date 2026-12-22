@@ -19,6 +19,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/supersonicwii.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/supersonicwii.zip",
+        "update": false
     }
 }

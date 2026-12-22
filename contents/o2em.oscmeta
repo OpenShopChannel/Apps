@@ -19,7 +19,8 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/o2em.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/o2em.zip",
+        "update": false
     },
     "treatments": [
         {

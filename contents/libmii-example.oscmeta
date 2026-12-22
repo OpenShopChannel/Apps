@@ -17,6 +17,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/libmii-example.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/libmii-example.zip",
+        "update": false
     }
 }

@@ -21,6 +21,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/wiimednafen.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/wiimednafen.zip",
+        "update": false
     }
 }

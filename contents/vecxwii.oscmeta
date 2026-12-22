@@ -2,6 +2,9 @@
     "information": {
         "name": "VectrexWii",
         "author": "Aruskano",
+        "authors": [
+            "cmyksoda"
+        ],
         "category": "emulators",
         "supported_platforms": [
             "wii",
@@ -13,12 +16,19 @@
             "GameCube Controller",
             "SDHC"
         ],
-        "version": "0.3"
+        "flags": [
+            "ai_assisted"
+        ],
+        "notices": {
+            "ai_statement": "I use Claude Code, and occasionally Codex, in almost everything I make. I take full responsibility for everything I publish, and I work hard to understand how my software works. Before publishing a finished release, I make sure my code is formatted for legibility, is as free of dead code as I can tell, and has only clean, necessary comments. Full statement: https://github.com/cmyksoda/cmyksoda/blob/main/AI_USAGE.md"
+        },
+        "version": "auto"
     },
     "source": {
-        "type": "url",
+        "type": "github_release",
         "format": "zip",
-        "location": "https://wiibrew.org/w/images/2/2c/Vecxwii.zip"
+        "repository": "cmyksoda/vectrexwii",
+        "file": "vecxwii.zip"
     },
     "treatments": [
         {
@@ -26,16 +36,6 @@
             "arguments": [
                 "vecxwii/",
                 "apps/vecxwii/"
-            ]
-        },
-        {
-            "treatment": "meta.init"
-        },
-        {
-            "treatment": "meta.set",
-            "arguments": [
-                "release_date",
-                "20110701000000"
             ]
         }
     ]

@@ -18,6 +18,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/USB_Toggle.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/USB_Toggle.zip",
+        "update": false
     }
 }

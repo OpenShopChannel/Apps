@@ -21,6 +21,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/tworld-wii.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/tworld-wii.zip",
+        "update": false
     }
 }

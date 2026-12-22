@@ -18,7 +18,8 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/SSRT.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/SSRT.zip",
+        "update": false
     },
     "treatments": [
         {

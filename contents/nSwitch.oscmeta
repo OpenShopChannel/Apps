@@ -13,6 +13,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/nSwitch.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/nSwitch.zip",
+        "update": false
     }
 }

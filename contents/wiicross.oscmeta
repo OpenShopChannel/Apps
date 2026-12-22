@@ -19,6 +19,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/wiicross.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/wiicross.zip",
+        "update": false
     }
 }

@@ -21,6 +21,7 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/WiiQuizz.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/WiiQuizz.zip",
+        "update": false
     }
 }

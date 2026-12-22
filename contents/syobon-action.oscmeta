@@ -18,7 +18,8 @@
     "source": {
         "type": "url",
         "format": "zip",
-        "location": "https://hbbarchive.oscwii.org/legacy/syobon-action.zip"
+        "location": "https://hbbarchive.oscwii.org/legacy/syobon-action.zip",
+        "update": false
     },
     "treatments": [
         {

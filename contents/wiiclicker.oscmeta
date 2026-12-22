@@ -1,0 +1,28 @@
+{
+  "information": {
+    "name": "Wii Clicker",
+    "author": "SimonYTB",
+    "category": "games",
+    "supported_platforms": [
+      "wii"
+    ],
+    "peripherals": [
+      "Wii Remote"
+    ],
+    "version": "1.0.0"
+  },
+  "source": {
+    "type": "url",
+    "format": "zip",
+    "location": "https://github.com/SimonYTB/Wii-clicker/releases/download/1.0.0/Wii.clicker.zip"
+  },
+  "treatments": [
+    {
+      "treatment": "contents.move",
+      "arguments": [
+        "Wil clicker/",
+        "apps/wiiclicker/"
+      ]
+    }
+  ]
+}

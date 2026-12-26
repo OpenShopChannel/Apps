@@ -23,7 +23,7 @@
     {
       "treatment": "contents.move",
       "arguments": [
-        "BlueBoxDodge/",
+        "BlueBoxDodge/BlueBoxDodge/",
         "apps/BlueBoxDodge/"
       ]
     }

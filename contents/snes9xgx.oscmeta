@@ -24,6 +24,6 @@
         "type": "github_release",
         "format": "zip",
         "repository": "dborth/snes9xgx",
-        "file": "Snes9xGX-*[!GameCube].zip"
+        "file": "Snes9xGX-*-Wii.zip"
     }
 }

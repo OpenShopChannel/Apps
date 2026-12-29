@@ -1,0 +1,15 @@
+{
+    "information": {
+        "name": "Rainbow Trail 138",
+        "author": "Next Gen Creative Systems",
+        "category": "games",
+        "supported_platforms": ["wii"],
+        "peripherals": ["Wii Remote", "Wii Remote", "Wii Remote", "Wii Remote", "Nunchuk", "SDHC"],
+        "version": "auto"
+    },
+    "source": {
+        "type": "url",
+        "format": "zip",
+        "location": "https://github.com/wearenextgen/rainbow-trail-138/releases/download/wii-sd-138/Rainbow-Trail-138-Wii-SD.zip"
+    }
+}

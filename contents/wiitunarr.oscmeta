@@ -3,9 +3,21 @@
     "name": "WiiFlix",
     "author": "AveyCole",
     "category": "media",
-    "supported_platforms": ["wii"],
-    "peripherals": ["Wii Remote", "Classic Controller", "SDHC"],
-    "version": "auto"
+    "supported_platforms": [
+      "wii"
+    ],
+    "peripherals": [
+      "Wii Remote",
+      "Classic Controller",
+      "SDHC"
+    ],
+    "version": "auto",
+    "flags": [
+      "ai_assisted"
+    ],
+    "notices": {
+      "ai_statement": "Claude is credited in earlier WiiTunarr commits for Wii Menu channel packaging and related documentation. Codex helped implement and debug the Wii client and companion bridge, including the quick menu, Plex On Demand relay, stream recovery, and setup tools. Codex also helped write tests, prepare release packages, and draft this submission. The release cross-build and automated relay tests passed. A clean physical Wii installation of this release candidate is still pending."
+    }
   },
   "source": {
     "type": "url",

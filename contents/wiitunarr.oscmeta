@@ -1,0 +1,15 @@
+{
+  "information": {
+    "name": "WiiFlix",
+    "author": "AveyCole",
+    "category": "media",
+    "supported_platforms": ["wii"],
+    "peripherals": ["Wii Remote", "Classic Controller", "SDHC"],
+    "version": "auto"
+  },
+  "source": {
+    "type": "url",
+    "format": "zip",
+    "location": "https://github.com/AveyCole/WiiTunarr/releases/download/wiiflix-v1.15.0-rc.1/WiiFlix-1.15.0-rc.1.zip"
+  }
+}

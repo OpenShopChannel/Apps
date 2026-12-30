@@ -1,0 +1,27 @@
+{
+  "information": {
+    "name": "Abaron Fisshingu",
+    "author": "ColdHorizon",
+    "category": "games",
+    "peripherals": [
+      "Wii Remote",
+      "SDHC"
+    ],
+    "version": "auto"
+  },
+  "source": {
+    "type": "github_release",
+    "format": "zip",
+    "repository": "ColdHorizon/Abaron_Fisshingu",
+    "file": "AbaronFisshingu.zip"
+  },
+  "treatments": [
+    {
+      "treatment": "contents.move",
+      "arguments": [
+        "AbaronFisshingu/apps/AbaronFisshingu",
+        "apps/AbaronFisshingu/"
+      ]
+    }
+  ]
+}

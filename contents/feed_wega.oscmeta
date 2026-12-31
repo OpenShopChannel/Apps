@@ -1,0 +1,31 @@
+{
+    "information": {
+        "name": "Feed Wega",
+        "author": "Feed Wega",
+        "category": "games",
+        "supported_platforms": [
+            "wii",
+            "vwii"
+        ],
+        "peripherals": [
+            "Wii Remote",
+            "Nunchuk",
+            "Classic Controller",
+            "GameCube Controller",
+            "SDHC"
+        ],
+        "flags": [
+            "ai_assisted"
+        ],
+        "notices": {
+            "ai_statement": "Claude wrote the code and made most of the models, textures and text, directed by the author. The announcer is a computer voice."
+        },
+        "version": "auto"
+    },
+    "source": {
+        "type": "github_release",
+        "format": "zip",
+        "repository": "snakeyfr/feed-wega",
+        "file": "feed_wega_wii.zip"
+    }
+}

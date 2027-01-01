@@ -1,0 +1,21 @@
+{
+    "information": {
+        "name": "WiiCast",
+        "author": "Spectreman",
+        "category": "media",
+        "supported_platforms": [
+            "wii"
+        ],
+        "peripherals": [
+            "Wii Remote",
+            "GameCube Controller"
+        ],
+        "version": "auto"
+    },
+    "source": {
+        "type": "github_release",
+        "format": "zip",
+        "repository": "Spectreman78/wiicast",
+        "file": "wiicast-wii.zip"
+    }
+}

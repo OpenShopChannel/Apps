@@ -1,0 +1,22 @@
+	{
+	    "information": {
+	        "name": "WiiCounter",
+	        "author": "Oxicify",
+	        "author_preferred_contacts": "",
+	        "category": "utilities",
+	        "peripherals": ["Wii Remote", "GameCube Controller", "SDHC"],
+	        "version": "auto"
+	    },
+	    "source": {
+	        "type": "github_release",
+	        "format": "zip",
+	        "repository": "Io-Oxicify/WiiCounter",
+	        "file": "WiiCounter.zip"
+	    },
+	    "treatments": [
+	        {
+	            "treatment": "contents.move",
+	            "arguments": ["wiicounter", "apps/wiicounter/"]
+	        }
+	    ]
+	}

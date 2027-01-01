@@ -1,0 +1,23 @@
+{
+    "information": {
+        "name": "NeoCavEX",
+        "author": "zeeboi9",
+        "category": "games",
+        "supported_platforms": [
+            "wii",
+            "vwii",
+            "wii_mini"
+        ],
+        "peripherals": [
+            "Wii Remote",
+            "GameCube Controller",
+            "Classic Controller"
+        ],
+        "version": "Beta 0.6.0"
+    },
+    "source": {
+        "type": "mediafire",
+        "format": "zip",
+        "location": "https://www.mediafire.com/file/hoh8q2lhblw6m3u/NeoCavEX.zip"
+    }
+}

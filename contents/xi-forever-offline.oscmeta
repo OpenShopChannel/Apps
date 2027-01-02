@@ -1,0 +1,34 @@
+{
+    "information": {
+        "name": "XI Forever Offline",
+        "author": "XI: Forever Offline",
+        "authors": [
+            "Joshua Tyree and the XI on Anything contributors",
+            "wize-logic"
+        ],
+        "category": "games",
+        "supported_platforms": [
+            "wii"
+        ],
+        "peripherals": [
+            "Wii Remote",
+            "Nunchuk",
+            "Classic Controller",
+            "GameCube Controller",
+            "USB Keyboard",
+            "SDHC"
+        ],
+        "flags": [
+            "ai_assisted"
+        ],
+        "notices": {
+            "ai_statement": "Developed with AI coding assistance (Claude and Codex) under the author's direction, on top of XI on Anything by Joshua Tyree and contributors. Tested in Dolphin and by a player on a real Wii (RVL-001). The complete source is published beside every release under the GNU General Public License v3.0."
+        },
+        "version": "auto"
+    },
+    "source": {
+        "type": "url",
+        "format": "zip",
+        "location": "https://xiforever.com/downloads/wii/XIFO-Wii.zip"
+    }
+}
